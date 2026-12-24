@@ -54,4 +54,4 @@ bash pi-start/uninstall.sh
 
 ## License
 
-MIT
+Free for personal use. You may install and run it, but not copy, change, share or sell it. See [LICENSE](LICENSE).
